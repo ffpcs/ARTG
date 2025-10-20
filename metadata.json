@@ -1,0 +1,5 @@
+{
+  "name": "American Revolution Trivia Challenge",
+  "description": "An interactive game to challenge your knowledge of the people, events, and history surrounding the American Revolution. Configure difficulty, number of questions, and compete for a spot on the leaderboard.",
+  "requestFramePermissions": []
+}
